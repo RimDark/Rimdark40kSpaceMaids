@@ -13,6 +13,6 @@ public class NyanDark40kMod : Mod
     {
         CurrentVersion = content.ModMetaData.ModVersion;
         harmony = new Harmony("NyanDark40k.Mod");
-        harmony.PatchAll();
+        harmony.PatchAll(typeof(NyanDark40kMod).Assembly);
     }
 }
